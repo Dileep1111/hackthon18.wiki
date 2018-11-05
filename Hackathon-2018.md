@@ -62,10 +62,10 @@ The voice recorder for speech input
 
 To set a remainder with the details like Date, Time, Month, Year etc.
 
-![Remainder](https://github.com/Dileep1111/hackthon18/blob/master/myVoiceAssistant/Documentation/4.png)
+![](https://github.com/Dileep1111/hackthon18/blob/master/myVoiceAssistant/Documentation/5-reminder.png)
 
 
-![Set Remainder](https://github.com/Dileep1111/hackthon18/blob/master/myVoiceAssistant/Documentation/4.png)
+![](https://github.com/Dileep1111/hackthon18/blob/master/myVoiceAssistant/Documentation/5.png)
 
 To know the weather of a particular place
 
